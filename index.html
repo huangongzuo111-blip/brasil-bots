@@ -150,6 +150,14 @@
     to  {opacity:1; transform:translateX(0) scale(1)}
   }
 
+  /* 🐾 Bichinhos virtuais —— 从下面弹出来 */
+  .js .card.cat-pet.in{animation-name:inPet}
+  @keyframes inPet{
+    from{opacity:0; transform:translateY(70px) scale(.8)}
+    55% {opacity:1; transform:translateY(-8px) scale(1.03)}
+    to  {opacity:1; transform:translateY(0) scale(1)}
+  }
+
   /* ⚽ Esportes —— 球滚进来：带旋转从左侧滚入 */
   .js .card.cat-play.in{animation-name:inBall}
   @keyframes inBall{
@@ -201,7 +209,7 @@
   <h1>🇧🇷 Nossos Bots</h1>
   <p>Tudo que a gente faz no Telegram, num lugar só.</p>
   <div class="pills">
-    <span class="pill">9 bots</span>
+    <span class="pill">6 bots</span>
     <span class="pill">100% grátis</span>
     <span class="pill">em português</span>
   </div>
@@ -220,31 +228,25 @@
 //   av   = avatars/ 里的文件名（没有就留空，会退化成一个字母）
 // ─────────────────────────────────────────────────────────────────
 const CATS = [
-  { key: "amor",  label: "💔 Relacionamento" },
   { key: "news",  label: "📰 Notícias" },
   { key: "work",  label: "💼 Trabalho e dinheiro" },
   { key: "play",  label: "⚽ Esportes" },
+  { key: "pet",   label: "🐾 Bichinhos virtuais" },
 ];
 
 const BOTS = [
-  { cat:"amor", name:"Tribunal do Crush", user:"TretaDoCrushBot", av:"TretaDoCrushBot.jpg",
-    desc:"Desafie os amigos e julgue as tretas", tag:"novo", icon:"💔" },
-  { cat:"news", name:"Notícias Agora", user:"NoticiasAgorabot", av:"NoticiasAgorabot.jpg",
-    desc:"As principais notícias do Brasil", icon:"📰" },
-  { cat:"news", name:"Radar BR Viral", user:"RadarBRViralbot", av:"RadarBRViralbot.jpg",
-    desc:"O que está bombando agora", icon:"🔥" },
   { cat:"news", name:"Brasil Sem Filtro", user:"brasil_sem_filtro_bot", av:"brasil_sem_filtro_bot.jpg",
     desc:"Vote nos assuntos do dia a dia", icon:"🇧🇷" },
   { cat:"work", name:"Empregos Brasil", user:"EmpregosBrasilbot", av:"EmpregosBrasilbot.jpg",
     desc:"Vagas por cidade e profissão", icon:"💼" },
-  { cat:"work", name:"Ofertas BR Hoje", user:"OfertasBRHojeBot", av:"OfertasBRHojeBot.jpg",
-    desc:"Compare preços e receba alertas", icon:"🛒" },
-  { cat:"play", name:"Radardo Esporte", user:"RadardoEsportebot", av:"RadardoEsportebot.jpg",
-    desc:"Resultados e análise dos confrontos", icon:"⚽" },
   { cat:"play", name:"Futebol em Foco", user:"FutebolEmFocoBot", av:"FutebolEmFocoBot.jpg",
     desc:"Brasileirão, tabelas e transferências", icon:"🏆" },
   { cat:"play", name:"Game na Veia", user:"game_na_veia_bot", av:"game_na_veia_bot.jpg",
     desc:"Quiz gamer diário e enquetes", icon:"🎮" },
+  { cat:"pet", name:"Mundo do Bichinho", user:"MeuTigreBRapp", av:"MeuTigreBRapp.jpg",
+    desc:"Cuide do seu bichinho: treine, evolua e desafie", tag:"novo", icon:"🐾" },
+  { cat:"pet", name:"Mundo Camaleão", user:"MeuCamaleaobot", av:"MeuCamaleaobot.jpg",
+    desc:"Explore regiões e complete sua coleção", tag:"novo", icon:"🦎" },
 ];
 
 const tg = window.Telegram && window.Telegram.WebApp;
