@@ -1,6 +1,6 @@
 # 🇧🇷 Nossos Bots — Mini App 目录页
 
-一个静态页，把目前在跑的 6 个 Telegram bot 列在一起。用户从任一 bot 点「🔗 Todos os bots」
+一个静态页，把目前在跑的 8 个 Telegram bot 列在一起。用户从任一 bot 点「🔗 Todos os bots」
 就能看到全套，点击直达。
 
 ## 为什么用这个而不是合并 bot
