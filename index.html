@@ -245,15 +245,15 @@ const BOTS = [
     desc:"Quiz gamer diário e enquetes", icon:"🎮" },
   { cat:"pet", name:"Mundo do Bichinho", user:"MeuBichinhoBRbot", av:"MeuBichinhoBRbot.jpg",
     desc:"Cuide do seu bichinho: treine, evolua e desafie", tag:"novo", icon:"🐾" },
-  { cat:"pet", name:"Mundo Camaleão", user:"MeuCamaleaobot", av:"MeuCamaleaobot.jpg",
+  { cat:"pet", name:"Mundo Camaleão", user:"MeuCamaleaobot", startapp:true, av:"MeuCamaleaobot.jpg",
     desc:"Explore regiões e complete sua coleção", tag:"novo", icon:"🦎" },
-  { cat:"pet", name:"Mundo do Lobo", user:"MeuLoboBRbot", av:"MeuLoboBRbot.jpg",
+  { cat:"pet", name:"Mundo do Lobo", user:"MeuLoboBRbot", startapp:true, av:"MeuLoboBRbot.jpg",
     desc:"Explore territórios e evolua seu lobo", tag:"novo", icon:"🐺" },
-  { cat:"pet", name:"Mundo do Pandinha", user:"MeuPandinhaBot", av:"MeuPandinhaBot.jpg",
+  { cat:"pet", name:"Mundo do Pandinha", user:"MeuPandinhaBot", startapp:true, av:"MeuPandinhaBot.jpg",
     desc:"Cuide do seu pandinha: treine e evolua", tag:"novo", icon:"🐼" },
-  { cat:"pet", name:"Mundo da Cobrinha", user:"MundoDaCobrinhaBot", av:"MundoDaCobrinhaBot.jpg",
+  { cat:"pet", name:"Mundo da Cobrinha", user:"MundoDaCobrinhaBot", startapp:true, av:"MundoDaCobrinhaBot.jpg",
     desc:"Cuide da sua cobrinha: treine e evolua", tag:"novo", icon:"🐍" },
-  { cat:"pet", name:"Mundo do Passarinho", user:"JornadaDasAsasBot", av:"JornadaDasAsasBot.jpg",
+  { cat:"pet", name:"Mundo do Passarinho", user:"JornadaDasAsasBot", startapp:true, av:"JornadaDasAsasBot.jpg",
     desc:"Cuide do seu passarinho: treine e evolua", tag:"novo", icon:"🐦" },
 ];
 
@@ -279,7 +279,7 @@ for (const c of CATS) {
 
   let idx = 0;
   for (const b of items) {
-    const url = "https://t.me/" + b.user;
+    const url = "https://t.me/" + b.user + (b.startapp ? "?startapp" : "");
     // 分类类名决定入场动画；--i 让同组卡片错开（不是整屏一起蹦出来）
     const card = el("a", "card cat-" + c.key);
     card.style.setProperty("--i", idx++);
